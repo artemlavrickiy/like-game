@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Небольшая игра</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1 -->
+  <div class="screen active">
+    <h1>Привет 🙂</h1>
+    <p>Если ты здесь — значит, ты не против немного поиграть</p>
+    <button onclick="next()">Начать</button>
+  </div>
+
+  <!-- 2 -->
+  <div class="screen">
+    <p>Давай сразу договоримся</p>
+    <p>Здесь нет правильных ответов</p>
+    <p>Есть только твоё настроение</p>
+    <button onclick="next()">Окей</button>
+    <button onclick="alert('Терпение 🙂')">А что будет дальше?</button>
+  </div>
+
+  <!-- 3 -->
+  <div class="screen">
+    <p>Нажми на кнопку ниже</p>
+    <button id="runBtn">Нажать</button>
+  </div>
+
+  <!-- 4 -->
+  <div class="screen">
+    <p><strong>Я знал, что ты выберешь это</strong></p>
+    <p>Теперь твоя очередь задавать правила</p>
+    <div class="row">
+      <button onclick="next()">Продолжить игру</button>
+      <button id="endBtn">Закончить</button>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="screen">
+    <p class="typing" id="typing1"></p>
+    <button onclick="next()">Дальше</button>
+  </div>
+
+  <!-- 6 -->
+  <div class="screen">
+    <p id="likeText">Мне нравится, как ты…</p>
+    <button onclick="nextLike()">Дальше</button>
+  </div>
+
+  <!-- 8 -->
+  <div class="screen">
+    <p>Знаешь, это странно…</p>
+    <p>Но я улыбаюсь, пока ты это читаешь</p>
+  </div>
+
+  <!-- 9 -->
+  <div class="screen">
+    <p>Я хочу тебе это сказать…</p>
+    <button onclick="next()">Дальше</button>
+  </div>
+
+  <!-- 10 -->
+  <div class="screen">
+    <h1>Ты мне нравишься 💛</h1>
+    <p>Просто честно</p>
+    <button onclick="next()">Дальше</button>
+  </div>
+
+  <!-- 11 -->
+  <div class="screen">
+    <p>А я тебе нравлюсь?</p>
+    <div class="row">
+      <button onclick="alert('Я рад это слышать 🙂')">Да</button>
+      <button id="noLikeBtn">Нет</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
